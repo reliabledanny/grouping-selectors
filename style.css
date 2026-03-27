@@ -1,0 +1,15 @@
+.first,
+.second {
+    font-size: 28px;
+    font-family: Helvetica, 'Times New Roman', sans-serif;
+}
+/* first button only */
+.first {
+    background-color: black;
+    color: white;
+}
+
+/* second button only */
+.second {
+    background-color: yellow;
+}
